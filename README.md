@@ -1,0 +1,2 @@
+# Detecci-n-de-Fraude-y-Riesgo-Transaccional-en-PostgreSQL
+En el sector Fintech, las pérdidas por contracargos (*chargebacks*) y ataques automatizados erosionan directamente el margen operativo. Este proyecto implementa un motor de reglas analíticas en **PostgreSQL** para detectar tres tipologías críticas de fraude transaccional: **Viaje Imposible**, **Card Testing** y **Granjas de Dispositivos**.
